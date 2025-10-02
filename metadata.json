@@ -1,0 +1,5 @@
+{
+  "name": "AI Portfolio Generator",
+  "description": "An application that fetches GitHub repositories for a specific user and uses the Gemini API to generate detailed, visually appealing portfolio cards for each project.",
+  "requestFramePermissions": []
+}
